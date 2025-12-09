@@ -1,0 +1,1 @@
+{"uuid":"d6c73997-3090-4627-a7e9-fff64d288a50","name":"comman.BaseSetUp.afterTest","children":["c196e872-0a8a-43ec-ad38-e01fd2ace11a"],"description":"","befores":[],"afters":[{"name":"afterTest","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764916963992,"stop":1764916964297}],"start":1764916963992,"stop":1764916964297}

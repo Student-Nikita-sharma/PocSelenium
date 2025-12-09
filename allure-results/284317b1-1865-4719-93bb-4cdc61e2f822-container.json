@@ -1,0 +1,1 @@
+{"uuid":"284317b1-1865-4719-93bb-4cdc61e2f822","name":"comman.BaseSetUp.bm","children":["97c438eb-dc00-46b0-bcff-52eca071cc45"],"description":"","befores":[{"name":"bm","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764918664989,"stop":1764918664989}],"afters":[],"start":1764918664988,"stop":1764918664989}

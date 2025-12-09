@@ -1,0 +1,11 @@
+05-12-2025 12:18:34 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:18:34 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:18:42 INFO  comman.BaseSetUp - URL launched successfully
+05-12-2025 12:18:52 INFO  comman.BaseSetUp - User logged in successfully
+05-12-2025 12:18:52 INFO  comman.BaseSetUp - Extent Report initialized successfully
+05-12-2025 12:18:52 INFO  comman.BaseSetUp - ===== Starting Test: verifyLoginFun =====
+05-12-2025 12:18:53 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyLoginFun
+05-12-2025 12:18:53 INFO  comman.BaseSetUp - Screenshot saved: verifyLoginFun.png
+05-12-2025 12:18:54 INFO  comman.BaseSetUp - Browser closed successfully
+05-12-2025 12:18:54 INFO  comman.BaseSetUp - Extent Report generated successfully
+05-12-2025 12:18:54 INFO  comman.BaseSetUp - ===== Test Execution Finished =====

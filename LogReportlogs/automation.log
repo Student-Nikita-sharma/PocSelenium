@@ -1,0 +1,74 @@
+05-12-2025 12:21:53 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:21:53 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:22:00 INFO  comman.BaseSetUp - URL launched successfully
+05-12-2025 12:22:10 INFO  comman.BaseSetUp - User logged in successfully
+05-12-2025 12:22:10 INFO  comman.BaseSetUp - Extent Report initialized successfully
+05-12-2025 12:22:10 INFO  comman.BaseSetUp - ===== Starting Test: verifyLoginFun =====
+05-12-2025 12:22:11 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyLoginFun
+05-12-2025 12:22:11 INFO  comman.BaseSetUp - Screenshot saved: verifyLoginFun.png
+05-12-2025 12:22:12 INFO  comman.BaseSetUp - Browser closed successfully
+05-12-2025 12:22:12 INFO  comman.BaseSetUp - Extent Report generated successfully
+05-12-2025 12:22:12 INFO  comman.BaseSetUp - ===== Test Execution Finished =====
+05-12-2025 12:24:39 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:24:39 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:24:52 INFO  comman.BaseSetUp - URL launched successfully
+05-12-2025 12:25:02 INFO  comman.BaseSetUp - User logged in successfully
+05-12-2025 12:25:02 INFO  comman.BaseSetUp - Extent Report initialized successfully
+05-12-2025 12:25:02 INFO  comman.BaseSetUp - ===== Starting Test: verifyLoginFun =====
+05-12-2025 12:25:03 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyLoginFun
+05-12-2025 12:25:04 INFO  comman.BaseSetUp - Screenshot saved: verifyLoginFun.png
+05-12-2025 12:25:04 INFO  comman.BaseSetUp - Browser closed successfully
+05-12-2025 12:25:04 INFO  comman.BaseSetUp - Extent Report generated successfully
+05-12-2025 12:25:04 INFO  comman.BaseSetUp - ===== Test Execution Finished =====
+05-12-2025 12:39:45 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:39:45 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:39:52 INFO  comman.BaseSetUp - URL launched successfully
+05-12-2025 12:40:01 INFO  comman.BaseSetUp - User logged in successfully
+05-12-2025 12:40:02 INFO  comman.BaseSetUp - Extent Report initialized successfully
+05-12-2025 12:40:02 INFO  comman.BaseSetUp - ===== Starting Test: verifyAdminAddUserFunctionality =====
+05-12-2025 12:40:48 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyAdminAddUserFunctionality
+05-12-2025 12:40:48 INFO  comman.BaseSetUp - Screenshot saved: verifyAdminAddUserFunctionality.png
+05-12-2025 12:40:48 INFO  comman.BaseSetUp - ===== Starting Test: searchAndUpdateUser =====
+05-12-2025 12:41:04 INFO  comman.BaseSetUp - Capturing screenshot for test: searchAndUpdateUser
+05-12-2025 12:41:04 INFO  comman.BaseSetUp - Screenshot saved: searchAndUpdateUser.png
+05-12-2025 12:41:04 INFO  comman.BaseSetUp - ===== Starting Test: deleteUser =====
+05-12-2025 12:41:13 INFO  comman.BaseSetUp - Capturing screenshot for test: deleteUser
+05-12-2025 12:41:14 INFO  comman.BaseSetUp - Screenshot saved: deleteUser.png
+05-12-2025 12:41:14 INFO  comman.BaseSetUp - Browser closed successfully
+05-12-2025 12:41:14 INFO  comman.BaseSetUp - Extent Report generated successfully
+05-12-2025 12:41:14 INFO  comman.BaseSetUp - ===== Test Execution Finished =====
+05-12-2025 12:47:40 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:47:40 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:48:49 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+05-12-2025 12:48:49 INFO  comman.BaseSetUp - Browser selected from config: null
+05-12-2025 12:48:57 INFO  comman.BaseSetUp - URL launched successfully
+05-12-2025 12:49:06 INFO  comman.BaseSetUp - User logged in successfully
+05-12-2025 12:49:07 INFO  comman.BaseSetUp - Extent Report initialized successfully
+05-12-2025 12:49:07 INFO  comman.BaseSetUp - ===== Starting Test: verifyAdminAddUserFunctionality =====
+05-12-2025 12:49:52 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyAdminAddUserFunctionality
+05-12-2025 12:49:52 INFO  comman.BaseSetUp - Screenshot saved: verifyAdminAddUserFunctionality.png
+05-12-2025 12:49:52 INFO  comman.BaseSetUp - ===== Starting Test: searchAndUpdateUser =====
+05-12-2025 12:50:07 INFO  comman.BaseSetUp - Capturing screenshot for test: searchAndUpdateUser
+05-12-2025 12:50:07 INFO  comman.BaseSetUp - Screenshot saved: searchAndUpdateUser.png
+05-12-2025 12:50:07 INFO  comman.BaseSetUp - ===== Starting Test: deleteUser =====
+05-12-2025 12:50:09 INFO  comman.BaseSetUp - Capturing screenshot for test: deleteUser
+05-12-2025 12:50:09 INFO  comman.BaseSetUp - Browser closed successfully
+05-12-2025 12:50:10 INFO  comman.BaseSetUp - Extent Report generated successfully
+05-12-2025 12:50:10 INFO  comman.BaseSetUp - ===== Test Execution Finished =====
+08-12-2025 00:56:43 INFO  comman.BaseSetUp - ===== Test Execution Started =====
+08-12-2025 00:56:43 INFO  comman.BaseSetUp - Browser selected from config: null
+08-12-2025 00:56:53 INFO  comman.BaseSetUp - URL launched successfully
+08-12-2025 00:57:04 INFO  comman.BaseSetUp - User logged in successfully
+08-12-2025 00:57:04 INFO  comman.BaseSetUp - Extent Report initialized successfully
+08-12-2025 00:57:05 INFO  comman.BaseSetUp - ===== Starting Test: verifyAdminAddUserFunctionality =====
+08-12-2025 00:57:49 INFO  comman.BaseSetUp - Capturing screenshot for test: verifyAdminAddUserFunctionality
+08-12-2025 00:57:50 INFO  comman.BaseSetUp - Screenshot saved: verifyAdminAddUserFunctionality.png
+08-12-2025 00:57:50 INFO  comman.BaseSetUp - ===== Starting Test: searchAndUpdateUser =====
+08-12-2025 00:58:09 INFO  comman.BaseSetUp - Capturing screenshot for test: searchAndUpdateUser
+08-12-2025 00:58:09 INFO  comman.BaseSetUp - Screenshot saved: searchAndUpdateUser.png
+08-12-2025 00:58:09 INFO  comman.BaseSetUp - ===== Starting Test: deleteUser =====
+08-12-2025 00:58:21 INFO  comman.BaseSetUp - Capturing screenshot for test: deleteUser
+08-12-2025 00:58:21 INFO  comman.BaseSetUp - Screenshot saved: deleteUser.png
+08-12-2025 00:58:22 INFO  comman.BaseSetUp - Browser closed successfully
+08-12-2025 00:58:23 INFO  comman.BaseSetUp - Extent Report generated successfully
+08-12-2025 00:58:23 INFO  comman.BaseSetUp - ===== Test Execution Finished =====

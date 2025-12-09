@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <Appenders>
+
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{dd-MM-yyyy HH:mm:ss} %-5p %c - %m%n"/>
+        </Console>
+
+        <File name="FileLogger" fileName="C:/Users/hp/OneDrive/Documents/Map_selenium_workspace/HRMFrameWork/LogReportlogs/automation.log" append="true">
+            <PatternLayout pattern="%d{dd-MM-yyyy HH:mm:ss} %-5p %c - %m%n"/>
+        </File>
+
+    </Appenders>
+
+    <Loggers>
+
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+
+    </Loggers>
+</Configuration>
